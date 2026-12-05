@@ -1,0 +1,3 @@
+* text=auto
+# Keep the telemetry data files byte-for-byte as provided
+*.dat -text

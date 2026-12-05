@@ -1,0 +1,10 @@
+<Project>
+  <!-- Settings shared by every project in the FDMS solution -->
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Authors>SENG3020 Group 4</Authors>
+    <Product>Flight Data Management System</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
