@@ -1,7 +1,7 @@
 /*
  * FILE          : TelemetryLineParser.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Happy Tyagi
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-05
  * DESCRIPTION   :
  *    Turns one comma separated telemetry line (APPENDIX D) into a

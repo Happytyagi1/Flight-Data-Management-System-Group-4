@@ -1,7 +1,7 @@
 /*
  * FILE          : TransmissionController.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Happy Tyagi
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-08
  * DESCRIPTION   :
  *    Main loop of the aircraft: read a record, packetize it, calculate the

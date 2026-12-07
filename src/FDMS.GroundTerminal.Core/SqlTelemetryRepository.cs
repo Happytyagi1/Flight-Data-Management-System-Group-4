@@ -1,7 +1,7 @@
 /*
  * FILE          : SqlTelemetryRepository.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Tri Phan
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-10
  * DESCRIPTION   :
  *    Microsoft SQL Server (Azure SQL) repository. Every value is passed as a

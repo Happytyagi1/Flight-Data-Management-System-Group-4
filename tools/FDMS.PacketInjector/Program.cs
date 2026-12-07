@@ -1,7 +1,7 @@
 /*
  * FILE          : Program.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Tri Phan
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-15
  * DESCRIPTION   :
  *    Test tool that sends hand-written packets (good and bad) to the ground

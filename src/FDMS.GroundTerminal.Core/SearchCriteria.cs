@@ -1,7 +1,7 @@
 /*
  * FILE          : SearchCriteria.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Tri Phan
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-09
  * DESCRIPTION   :
  *    Search filter used by the GUI and the repositories (REQ-FN-050):

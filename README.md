@@ -144,7 +144,6 @@ The test files are in `TestData/OffNominal` (empty, short, malformed and extreme
 
 | Member | Responsibility |
 |---|---|
-| Happy Tyagi | Aircraft Transmitter, telemetry parser |
+| Happy | Aircraft Transmitter, telemetry parser, database, repositories, packet injector |
 | Donald Attu | Packet protocol, checksum, listener, packet processor |
-| Tri Phan | Database, repositories, packet injector |
 | Nathanael Agnintedem Tsayem | WPF Ground Terminal, export, CI |

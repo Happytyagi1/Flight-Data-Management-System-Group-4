@@ -1,7 +1,7 @@
 /*
  * FILE          : Program.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Happy Tyagi
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-08
  * DESCRIPTION   :
  *    Entry point of the Aircraft Transmission System. Builds the objects,

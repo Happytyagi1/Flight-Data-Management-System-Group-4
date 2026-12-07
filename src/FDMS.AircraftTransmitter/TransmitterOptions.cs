@@ -1,7 +1,7 @@
 /*
  * FILE          : TransmitterOptions.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Happy Tyagi
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-07
  * DESCRIPTION   :
  *    Reads and validates the Aircraft Transmitter command line:

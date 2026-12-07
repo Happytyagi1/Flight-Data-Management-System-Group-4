@@ -1,7 +1,7 @@
 /*
  * FILE          : TransmitterTests.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Happy Tyagi
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-16
  * DESCRIPTION   :
  *    Unit tests for the Aircraft Transmitter: file reader (ATS-READ),

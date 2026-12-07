@@ -1,7 +1,7 @@
 /*
  * FILE          : TelemetryRow.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Tri Phan
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-09
  * DESCRIPTION   :
  *    One stored telemetry record as shown on screen and in search results,

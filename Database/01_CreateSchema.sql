@@ -1,7 +1,7 @@
 /*
  * FILE          : 01_CreateSchema.sql
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Tri Phan
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-08
  * DESCRIPTION   :
  *    Creates the FDMS tables, indexes and view. Safe to run more than once.

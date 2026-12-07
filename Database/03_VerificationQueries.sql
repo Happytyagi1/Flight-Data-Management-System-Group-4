@@ -1,7 +1,7 @@
 /*
  * FILE          : 03_VerificationQueries.sql
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Tri Phan
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-08
  * DESCRIPTION   :
  *    Queries used during testing to check what the ground terminal stored.

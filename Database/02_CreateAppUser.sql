@@ -1,7 +1,7 @@
 /*
  * FILE          : 02_CreateAppUser.sql
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Tri Phan
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-08
  * DESCRIPTION   :
  *    Creates a contained database user for the ground terminal with only

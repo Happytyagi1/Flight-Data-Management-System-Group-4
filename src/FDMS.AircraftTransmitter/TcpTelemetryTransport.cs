@@ -1,7 +1,7 @@
 /*
  * FILE          : TcpTelemetryTransport.cs
  * PROJECT       : SENG3020 - Flight Data Management System (Group 4)
- * PROGRAMMER    : Happy Tyagi
+ * PROGRAMMER    : Happy
  * FIRST VERSION : 2026-11-08
  * DESCRIPTION   :
  *    Sends packets to the ground terminal over a TCP socket. Retries the
